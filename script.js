@@ -37,7 +37,7 @@
   }
 
   // ---------- Smooth scroll handled by CSS; ensure active link ----------
-  const sections = ['home', 'about', 'skills', 'projects', 'gallery', 'research', 'contact']
+  const sections = ['home', 'skills', 'projects', 'gallery', 'research', 'contact']
     .map(id => document.getElementById(id))
     .filter(Boolean);
   const linkMap = new Map();
