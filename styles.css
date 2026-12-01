@@ -903,7 +903,8 @@ p { margin: 0 0 1rem; color: var(--btc-muted); }
 }
 .research-map {
   width: 100%;
-  height: 460px;
+  display: block;
+  height: auto;
   background: var(--btc-surface2);
 }
 html:not([data-theme="light"]) .leaflet-tile {

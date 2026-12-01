@@ -7,3 +7,12 @@ node_modules
 
 # Large local-only datasets (not used by the site)
 BanjirBekasi.json
+
+# Private WebGIS source and data
+web project/
+
+# Local CV copies (published copy lives in assets/)
+/Farmana Ditya*.pdf
+
+# Local final project files
+output proyek akhir/

@@ -84,45 +84,6 @@
     }).addTo(heroMap);
   }
 
-  // ---------- Leaflet: Research study area ----------
-  if (window.L && document.getElementById('researchMap')) {
-    const sukoharjoCenter = [-7.6822, 110.8330];
-    const researchMap = L.map('researchMap', {
-      center: sukoharjoCenter,
-      zoom: 11,
-      zoomControl: true,
-      attributionControl: true,
-      scrollWheelZoom: false,
-    });
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '© OpenStreetMap',
-      maxZoom: 19,
-    }).addTo(researchMap);
-
-    // Pulsing marker for Sukoharjo center
-    const pulseIcon = L.divIcon({
-      className: 'pulse-marker',
-      html: '<span class="pulse-core"></span><span class="pulse-ring"></span>',
-      iconSize: [20, 20],
-      iconAnchor: [10, 10],
-    });
-    L.marker(sukoharjoCenter, { icon: pulseIcon })
-      .addTo(researchMap)
-      .bindPopup('<strong>Kabupaten Sukoharjo</strong><br>Urban sprawl study area');
-
-    // Inject pulse marker styles once
-    if (!document.getElementById('pulseMarkerStyle')) {
-      const s = document.createElement('style');
-      s.id = 'pulseMarkerStyle';
-      s.textContent = `
-        .pulse-marker { position: relative; width: 20px; height: 20px; }
-        .pulse-core { position: absolute; inset: 5px; background: #627EEA; border-radius: 50%; box-shadow: 0 0 12px #627EEA; }
-        .pulse-ring { position: absolute; inset: 0; border-radius: 50%; background: rgba(98,126,234,0.5); animation: ping 1.5s ease-out infinite; }
-      `;
-      document.head.appendChild(s);
-    }
-  }
-
   // ---------- Preload slider images ----------
   // Lazy images in off-screen slides are clipped by the slider and never
   // load until shown, so load a slider's images once it nears the viewport.

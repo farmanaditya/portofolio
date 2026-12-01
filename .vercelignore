@@ -7,3 +7,12 @@ style_reference.txt
 node_modules
 *.pptx
 Farmana Ditya Alya Safitri-resume.pdf
+
+# Private WebGIS source and data
+web project/
+
+# Local CV copies (published copy lives in assets/)
+/Farmana Ditya*.pdf
+
+# Local final project files
+output proyek akhir/
